@@ -1,0 +1,92 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #ffe6f2; /* Açık pembe arka plan */
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+.baslik {
+    color: #ff69b4; /* Sıcak pembe */
+    font-size: 3em; /* Kocaman başlık */
+    margin-bottom: 20px;
+    animation: pulse 1.5s infinite; /* Kalp atışı efekti */
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.soru {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.buton-kutusu {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Butonlar arası boşluk */
+    flex-wrap: wrap; /* Küçük ekranlarda alta geçsinler */
+    margin-top: 30px;
+}
+
+.buton {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Butonların büyüme/küçülme animasyonu için */
+    font-weight: bold;
+    min-width: 120px; /* Butonların başlangıç minimum genişliği */
+}
+
+.evet {
+    background-color: #4CAF50; /* Yeşil */
+    color: white;
+}
+
+.evet:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.hayir {
+    background-color: #f44336; /* Kırmızı */
+    color: white;
+}
+
+.hayir:hover {
+    background-color: #da190b;
+    transform: scale(0.95);
+}
+
+.mesaj {
+    margin-top: 40px;
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ff69b4;
+}
+
+/* Cevap verildikten sonra Hayır butonunun gizlenmesi */
+.hayir.gizli {
+    display: none;
+}
